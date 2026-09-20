@@ -103,11 +103,11 @@ H5 = Sistema_Activo AND ((B2 AND NOT B1) OR (B3 AND NOT B2))
 
 ### Evidencias del desarrollo manual
 
-> **[INSERTAR AQUÍ IMAGEN 1 – Desarrollo inicial realizado en papel]**
+> **[<img width="1280" height="598" alt="image" src="https://github.com/user-attachments/assets/1c945c9a-f875-4c82-9d27-c33395d491db" /> – Desarrollo inicial realizado en papel]**
 
-> **[INSERTAR AQUÍ IMAGEN 2 – Tabla de verdad / análisis de combinaciones]**
+> **[<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/1077a34a-56fb-4612-a2f3-7d1796005452" /> – Tabla de verdad / análisis de combinaciones]**
 
-> **[INSERTAR AQUÍ IMAGEN 3 – Diseño inicial de la lógica Ladder realizado en papel, si aplica]**
+> **[<img width="1280" height="767" alt="image" src="https://github.com/user-attachments/assets/9b198ffb-0975-40c2-ae96-edc8121e4e69" /> – Diseño inicial de la lógica Ladder realizado en papel, si aplica]**
 
 **Figura 1.** Desarrollo manual y análisis inicial de la lógica del sistema.
 
