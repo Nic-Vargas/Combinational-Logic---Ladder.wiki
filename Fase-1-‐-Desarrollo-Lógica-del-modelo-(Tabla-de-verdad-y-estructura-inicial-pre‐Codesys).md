@@ -11,7 +11,6 @@ El desarrollo se realizó progresivamente, iniciando con el análisis manual de 
 
 Una vez comprobado su funcionamiento, la misma lógica fue replicada en OpenPLC y configurada para su posterior implementación sobre un Arduino Uno. Como etapa final, se plantea validar el circuito mediante un prototipo electrónico y posteriormente realizar el montaje físico.
 
----
 
 ## 2. Objetivo
 
@@ -19,7 +18,6 @@ Diseñar e implementar un sistema de control lógico capaz de interpretar las se
 
 Adicionalmente, se busca comprobar la posibilidad de trasladar una misma solución de automatización entre diferentes plataformas de programación y control, conservando su comportamiento lógico.
 
----
 
 ## 3. Descripción general del sistema
 
@@ -48,7 +46,6 @@ Para conservar el estado de funcionamiento después de pulsar START, se utiliza 
 
 Esta variable actúa como habilitación general de la lógica de monitoreo.
 
----
 
 ## 4. Entradas y salidas
 
@@ -66,7 +63,6 @@ Esta variable actúa como habilitación general de la lógica de monitoreo.
 | H5 | Salida BOOL | Indicador de error de sensores |
 | Sistema_Activo | Variable interna BOOL | Estado de habilitación del sistema |
 
----
 
 ## 5. Desarrollo inicial de la lógica
 
@@ -115,7 +111,6 @@ H5 = Sistema_Activo AND ((B2 AND NOT B1) OR (B3 AND NOT B2))
 
 **Figura 1.** Desarrollo manual y análisis inicial de la lógica del sistema.
 
----
 
 ## 6. Implementación del sistema START/RESET
 
